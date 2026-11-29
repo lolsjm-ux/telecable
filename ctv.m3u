@@ -20,11 +20,11 @@ https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
 #EXTINF:-1 group-title="Nacional",Las estrellas
 https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_4.m3u8
 #EXTINF:-1 group-title="Nacional",Teleonce
-http://23.153.217.158:8080/34wazu564bemu89w/72maxe529weda74w/69409
+http://179.60.224.196:8000/play/a0dv/index.m3u8
 #EXTINF:-1 group-title="General",Univisión
 https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast-audio_eng=128000-video=4000000.m3u8
 #EXTINF:-1 group-title="Nacional",Canal 13
-http://redworld.pro:8880/live/Israel24/28ScypQbJ6pd/533385.m3u8
+http://181.119.177.253:8000/play/a033/index.m3u8
 #EXTINF:-1 group-title="General",Telefe
 https://dalive.site:443/Demoluisfuentealba01/94yzwDN2Lv6I9TG3vUX/272042
 #EXTINF:-1 group-title="General",Caracol
