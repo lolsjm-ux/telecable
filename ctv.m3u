@@ -30,7 +30,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/un
 #EXTINF:-1 group-title="General",Telefe
 https://dalive.site:443/Demoluisfuentealba01/94yzwDN2Lv6I9TG3vUX/272042
 #EXTINF:-1 group-title="General",Caracol
-https://dalive.site:443/Demoluisfuentealba01/94yzwDN2Lv6I9TG3vUX/21156
+http://190.60.41.52:25000/play/a031/index.m3u8
 #EXTINF:-1 group-title="General",RCN +
 https://rcntv-rcnmas-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="General",TVE
@@ -47,18 +47,16 @@ https://stream.castr.com/6a6b6a5aa395248409704102/live_0be585b08c3611f1bf789b5cb
 https://guastream.com:3249/stream/play.m3u8
 #EXTINF:-1 group-title="Nacional",Nuevo mundo
 https://nuevomundo.gt/c29-hls/index.m3u8?version=controles-mobile-1
-#EXTINF:-1 group-title="Nacional",TVA
-https://live-sa.streann.tech/canalcatolico1/canalcatolico1/chunks.m3u8?auth=eyJhbGciOiJIUzI1NiJ9.eyJ1aWQiOiJhbm9ueW1vdXMiLCJleHAiOjE3OTQ5NTc4MzgsInJpZCI6IjU3ZmViNDU5MmNkYzBjY2UyNjVhMzkyOSIsImtleSI6ImtleTEiLCJjaWQiOiI2MmNjNzBjOWU0YjAxNzNlMGY0ZDcwOTMifQ.yqeWyWbOsEKolLUWwVq2g1mtfGh_gtZ7oKdxZnXDLRk
 #EXTINF:-1 group-title="General",Telemundo
-http://elpapanatas.space:8080/12meses72823625/12meses72823625/1045
+http://190.60.41.52:25000/play/a02o/index.m3u8
 #EXTINF:-1 group-title="General",Canal 27
 https://ch1-c27.duin.dev/hls/0/stream.m3u8
 #EXTINF:-1 group-title="Novelas",Pasiones
 http://38.190.100.202:8000/play/a04y/index.m3u8
 #EXTINF:-1 group-title="Novelas",Corazon
-https://azt-cz.otteravision.com/azt/cz/cz_720p_high.m3u8
+http://190.60.41.52:25000/play/a04s/index.m3u8
 #EXTINF:-1 group-title="Novelas",tlnovelas
-http://205.235.6.29:8000/play/a0wi/index.m3u8?hls
+http://190.60.41.52:25000/play/a00d/index.m3u8
 #EXTINF:-1 group-title="Nacional",Azteca Guate
 https://guastream.com:3996/stream/play.m3u8
 #EXTINF:-1 group-title="Nacional",Azteca
@@ -78,13 +76,13 @@ http://190.60.41.52:25000/play/a01q/index.m3u8
 #EXTINF:-1 group-title="Deportes",ESPN2
 http://190.60.41.52:25000/play/a00m/index.m3u8
 #EXTINF:-1 group-title="Deportes",ESPN 3
-http://elpapanatas.space:8080/12meses72823625/12meses72823625/1127
+http://190.60.41.52:25000/play/a00n/index.m3u8
 #EXTINF:-1 group-title="Deportes",ESPN 4
-http://elpapanatas.space:8080/12meses72823625/12meses72823625/258744
+http://190.60.41.52:25000/play/a00j/index.m3u8
 #EXTINF:-1 group-title="Deportes",ESPN 5
-http://elpapanatas.space:8080/12meses72823625/12meses72823625/240450
+http://190.60.41.52:25000/play/a02a/index.m3u8
 #EXTINF:-1 group-title="Deportes",ESPN 6
-http://elpapanatas.space:8080/12meses72823625/12meses72823625/240451
+http://190.60.41.52:25000/play/a01s/index.m3u8
 #EXTINF:-1 group-title="Deportes",claro
 http://elpapanatas.space:8080/12meses72823625/12meses72823625/1123
 #EXTINF:-1 group-title="Deportes",M+ Liga de Campeones
@@ -228,4 +226,4 @@ https://operator2.barfik.org/live/1kjkt63535/h95736w8fc/2126796.ts
 #EXTINF:-1 group-title="Deportes",DZAN LA LIGA HD
 https://operator2.barfik.org/live/1kjkt63535/h95736w8fc/839972.ts
 #EXTINF:-1 group-title="Nacional",Fox hd
-http://45.228.234.62:8000/play/a00o/index.m3u8
+http://45.228.234.62:8000/play/a00o/index.m3u8 
