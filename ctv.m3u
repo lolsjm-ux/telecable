@@ -140,6 +140,148 @@ http://38.190.100.202:8000/play/a024/index.m3u8
 #EXTINF:-1 group-title="Películas",TNT
 http://38.190.100.202:8000/play/a020/index.m3u8
 #EXTINF:-1 group-title="Películas",TNT series
+#EXTM3U
+#EXTINF:-1 group-title="Nacional",Imagen
+http://elpapanatas.space:8080/12meses72823625/12meses72823625/243618
+#EXTINF:-1 group-title="Nacional",TVQ
+https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/source/index.m3u8
+#EXTINF:-1 group-title="Nacional",Canal 3
+https://guastream.com:3210/stream/play.m3u8
+#EXTINF:-1 group-title="Nacional",Guatevisión
+http://redworld.pro:8880/live/Israel24/28ScypQbJ6pd/533384.m3u8
+#EXTINF:-1 group-title="Nacional",Canal Antigua
+https://5ca9af4645e15.streamlock.net/antigua/videoantigua/chunklist_w662410708.m3u8
+#EXTINF:-1 group-title="Nacional",FOX
+http://190.61.101.11:7050/play/a0a4/index.m3u8?hlsmFlZ2lzIn0.e5m5faVnNpobcGlcYCLGPxITz8IX_7UhFuM5qNhKrMHLf_vNPAPpjkNVhwvemxQqoV1lB_TWxvZKPMmEEJLscQ&Expires=1795201572&Signature=KbFt7u9tCZS3Etk12Pv1Zm3AgORhankHX3B6+5wwssUSMY0jutpNnv3lruZ+UzoGiLMIGVqC6faV02tOX1AqbDLx5gNMaR4z2OC/8I3d/KT5iSqHgXZM+o0+nQWtsmkbwKm6S3dKOOAaa7oxrWK3Xm4P3nRfoVhqFk4lYLoWxBQn/duZ7ec97W1wOIp67fw58R9hGVSONZz9gstDeU1TE8/xWh1stMiaWqCBwuV3SbGyN11kcBG8NHCUp+oWm/nnnwYhCOW+RrrJ38zkrphUznq7wvgqlrR0s2IZZKQlob1vzaZAzDPl0ZJzoqsUxNY2Dw6vFXImmR4Owey8mpwR3A==&Key-Pair-Id=K4EI1QKCGKSTE
+#EXTINF:-1 group-title="Nacional",Televisiete
+https://guastream.com:3695/stream/play.m3u8
+#EXTINF:-1 group-title="Nacional",TVGT
+https://guastream.com:3905/stream/play.m3u8
+#EXTINF:-1 group-title="Nacional",TVS
+https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
+#EXTINF:-1 group-title="Nacional",Las estrellas
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index_4.m3u8
+#EXTINF:-1 group-title="Nacional",Teleonce
+http://179.60.224.196:8000/play/a0dv/index.m3u8
+#EXTINF:-1 group-title="Nacional",RCN GT
+http://45.228.234.62:8000/play/a062/index.m3u8
+#EXTINF:-1 group-title="Nacional",Canal 13
+http://190.61.101.11:7050/play/a07f/index.m3u8?hls
+#EXTINF:-1 group-title="General",Univisión
+https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast-audio_eng=128000-video=4000000.m3u8
+#EXTINF:-1 group-title="General",Telefe
+http://38.156.13.106:8888/play/a03v/index.m3u8
+#EXTINF:-1 group-title="General",Caracol
+http://190.60.41.52:25000/play/a031/index.m3u8
+#EXTINF:-1 group-title="General",RCN +
+http://181.78.8.199:8000/play/a09l/index.m3u8
+#EXTINF:-1 group-title="General",TVE
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_576.m3u8
+#EXTINF:-1 group-title="General",La 1
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
+#EXTINF:-1 group-title="General",Antena 3
+https://operator2.barfik.org/live/1kjkt63535/h95736w8fc/840234.ts
+#EXTINF:-1 group-title="Nacional",Sonora
+https://d2pwe8olhpvd2u.cloudfront.net/0/index.m3u8
+#EXTINF:-1 group-title="Nacional",Canal de gobierno
+https://stream.castr.com/6a6b6a5aa395248409704102/live_0be585b08c3611f1bf789b5cb219835e/tracks-a1/index.fmp4.m3u8
+#EXTINF:-1 group-title="Nacional",Tn23
+https://guastream.com:3751/stream/play.m3u8
+#EXTINF:-1 group-title="Nacional",Nuevo mundo
+https://nuevomundo.gt/c29-hls/index.m3u8?version=controles-mobile-1
+#EXTINF:-1 group-title="General",Telemundo
+http://190.60.41.52:25000/play/a02o/index.m3u8
+#EXTINF:-1 group-title="General",Canal 27
+https://ch1-c27.duin.dev/hls/0/stream.m3u8
+#EXTINF:-1 group-title="Novelas",Pasiones
+http://38.190.100.202:8000/play/a04y/index.m3u8
+#EXTINF:-1 group-title="Novelas",Corazon
+http://190.60.41.52:25000/play/a04s/index.m3u8
+#EXTINF:-1 group-title="Novelas",tlnovelas
+http://190.60.41.52:25000/play/a00d/index.m3u8
+#EXTINF:-1 group-title="Nacional",Azteca Guate
+https://guastream.com:3996/stream/play.m3u8
+#EXTINF:-1 group-title="Nacional",Azteca
+https://azt-mun.otteravision.com/azt/mun/mun_720p_high.m3u8
+#EXTINF:-1 group-title="Noticias",RT
+https://rt-esp.rttv.com/dvr/rtesp/playlist_2500Kb.m3u8
+#EXTINF:-1 group-title="Noticias",CNN
+https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="Noticias",DW
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/stream04/streamPlaylist.m3u8
+#EXTINF:-1 group-title="Noticias",France 24
+https://a-cdn.klowdtv.com/live2/france24sp_720p/chunks.m3u8
+#EXTINF:-1 group-title="Noticias",24H
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN
+http://38.156.13.106:8888/play/a053/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN2
+http://190.60.41.52:25000/play/a00m/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 3
+http://38.156.13.106:8888/play/a08g/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 4
+http://190.60.41.52:25000/play/a00j/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 5
+http://190.60.41.52:25000/play/a02a/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 6
+http://190.60.41.52:25000/play/a01s/index.m3u8
+#EXTINF:-1 group-title="Deportes",claro
+http://181.119.177.253:8000/play/a00t/index.m3u8
+#EXTINF:-1 group-title="Deportes",M+ Liga de Campeones
+http://31.43.191.125:8080/VIP016801731572621260/53ba9e59e315/264
+#EXTINF:-1 group-title="Deportes",M+ la liga
+http://23.153.217.158:8080/34wazu564bemu89w/72maxe529weda74w/60235
+#EXTINF:-1 group-title="Deportes",DSPORTS
+http://elpapanatas.space:8080/12meses72823625/12meses72823625/58220
+#EXTINF:-1 group-title="Deportes",DSPORTS 2
+http://elpapanatas.space:8080/12meses72823625/12meses72823625/58221
+#EXTINF:-1 group-title="Deportes",TUDN
+http://elpapanatas.space:8080/12meses72823625/12meses72823625/61978
+#EXTINF:-1 group-title="Deportes",Sky la liga
+http://190.61.101.11:7050/play/a04g/index.m3u8?hls
+#EXTINF:-1 group-title="Deportes",TNT sport
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8
+#EXTINF:-1 group-title="Deportes",TYC
+http://45.186.254.75:8000/play/a08n/index.m3u8
+#EXTINF:-1 group-title="Deportes",Dazn la liga
+http://31.43.191.125:8080/VIP016801731572621260/53ba9e59e315/243
+#EXTINF:-1 group-title="Deportes",Dazn
+http://31.43.191.125:8080/VIP016801731572621260/53ba9e59e315/128935
+#EXTINF:-1 group-title="Infantil",Cartoon network
+http://190.60.41.52:25000/play/a006/index.m3u8
+#EXTINF:-1 group-title="Infantil",Cartoonito
+http://190.60.41.52:25000/play/a04v/index.m3u8
+#EXTINF:-1 group-title="Infantil",Discovery kids
+http://190.60.41.52:25000/play/a05r/index.m3u8
+#EXTINF:-1 group-title="Infantil",Disney Channel
+http://38.156.13.106:8888/play/a04z/index.m3u8
+#EXTINF:-1 group-title="Infantil",Disney Jr
+http://190.60.41.52:25000/play/a00a/index.m3u8
+#EXTINF:-1 group-title="Infantil",Nickelodeon
+http://38.190.100.202:8000/play/a05t/index.m3u8
+#EXTINF:-1 group-title="Infantil",Nick JR
+http://elpapanatas.space:8080/12meses72823625/12meses72823625/907
+#EXTINF:-1 group-title="Infantil",Dreamworks
+http://190.60.41.52:25000/play/a011/index.m3u8
+#EXTINF:-1 group-title="Infantil",tooncast
+http://190.60.41.52:25000/play/a05c/index.m3u8
+#EXTINF:-1 group-title="Infantil",Bitme
+http://190.60.41.52:25000/play/a02m/index.m3u8
+#EXTINF:-1 group-title="Infantil",Clan
+http://23.153.217.158:8080/34wazu564bemu89w/72maxe529weda74w/12419
+#EXTINF:-1 group-title="Películas",Star channel
+http://38.190.100.202:8000/play/a02a/index.m3u8
+#EXTINF:-1 group-title="Películas",Warner
+http://38.190.100.202:8000/play/a023/index.m3u8
+#EXTINF:-1 group-title="Películas",Sony
+http://38.190.100.202:8000/play/a022/index.m3u8
+#EXTINF:-1 group-title="Películas",Universal
+http://38.190.100.202:8000/play/a00t/index.m3u8
+#EXTINF:-1 group-title="Películas",AXN
+http://38.190.100.202:8000/play/a024/index.m3u8
+#EXTINF:-1 group-title="Películas",TNT
+http://38.190.100.202:8000/play/a020/index.m3u8
+#EXTINF:-1 group-title="Películas",TNT series
 http://38.190.100.202:8000/play/a00x/index.m3u8
 #EXTINF:-1 group-title="Novelas",TNT novelas
 http://38.190.100.202:8000/play/a00z/index.m3u8
@@ -232,4 +374,4 @@ http://190.60.41.52:25000/play/a03k/index.m3u8
 #EXTINF:-1 group-title="Infantil",Memorias toons
 http://190.60.41.52:25000/play/a054/index.m3u8
 #EXTINF:-1 group-title="Películas",Memorias films
-http://190.60.41.52:25000/play/a052/index.m3u8 
+http://190.60.41.52:25000/play/a052/index.m3u8
