@@ -235,9 +235,7 @@ http://190.60.41.52:25000/play/a054/index.m3u8
 http://190.60.41.52:25000/play/a052/index.m3u8
 #EXTINF:-1 group-title="Deportes",ESPN premium
 http://38.156.13.106:8888/play/a04w/index.m3u8
-
 #EXTINF:-1 group-title="Deportes",Espn prueba 1
 http://38.156.13.106:8888/play/a053/index.m3u8
-
 #EXTINF:-1 group-title="Deportes",ESPN
-http://38.156.13.106:8888/play/a02g/index.m3u8
+http://38.156.13.106:8888/play/a02g/index.m3u8 
