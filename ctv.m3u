@@ -12,9 +12,9 @@ https://5ca9af4645e15.streamlock.net/antigua/videoantigua/chunklist_w662410708.m
 #EXTINF:-1 group-title="Nacional",FOX
 http://190.61.101.11:7050/play/a0a4/index.m3u8?hlsmFlZ2lzIn0.e5m5faVnNpobcGlcYCLGPxITz8IX_7UhFuM5qNhKrMHLf_vNPAPpjkNVhwvemxQqoV1lB_TWxvZKPMmEEJLscQ&Expires=1795201572&Signature=KbFt7u9tCZS3Etk12Pv1Zm3AgORhankHX3B6+5wwssUSMY0jutpNnv3lruZ+UzoGiLMIGVqC6faV02tOX1AqbDLx5gNMaR4z2OC/8I3d/KT5iSqHgXZM+o0+nQWtsmkbwKm6S3dKOOAaa7oxrWK3Xm4P3nRfoVhqFk4lYLoWxBQn/duZ7ec97W1wOIp67fw58R9hGVSONZz9gstDeU1TE8/xWh1stMiaWqCBwuV3SbGyN11kcBG8NHCUp+oWm/nnnwYhCOW+RrrJ38zkrphUznq7wvgqlrR0s2IZZKQlob1vzaZAzDPl0ZJzoqsUxNY2Dw6vFXImmR4Owey8mpwR3A==&Key-Pair-Id=K4EI1QKCGKSTE
 #EXTINF:-1 group-title="Nacional",Televisiete
-https://guastream.com:3695/stream/play.m3u8
+https://ddycmnicl95kp.cloudfront.net/live/hm8maie2jnn2/master.m3u8
 #EXTINF:-1 group-title="Nacional",TVGT
-https://guastream.com:3905/stream/play.m3u8
+https://stream.tvgtmedios.com/tvgt/index.m3u8
 #EXTINF:-1 group-title="Nacional",TVS
 https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
 #EXTINF:-1 group-title="Nacional",Las estrellas
@@ -44,7 +44,7 @@ https://d2pwe8olhpvd2u.cloudfront.net/0/index.m3u8
 #EXTINF:-1 group-title="Nacional",Canal de gobierno
 https://stream.castr.com/6a6b6a5aa395248409704102/live_0be585b08c3611f1bf789b5cb219835e/tracks-a1/index.fmp4.m3u8
 #EXTINF:-1 group-title="Nacional",Tn23
-https://guastream.com:3751/stream/play.m3u8
+https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
 #EXTINF:-1 group-title="Nacional",Nuevo mundo
 https://nuevomundo.gt/c29-hls/index.m3u8?version=controles-mobile-1
 #EXTINF:-1 group-title="General",Telemundo
