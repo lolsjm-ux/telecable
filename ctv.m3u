@@ -58,7 +58,7 @@ http://190.60.41.52:25000/play/a04s/index.m3u8
 #EXTINF:-1 group-title="Novelas",tlnovelas
 http://190.60.41.52:25000/play/a00d/index.m3u8
 #EXTINF:-1 group-title="Nacional",Azteca Guate
-https://guastream.com:3996/stream/play.m3u8
+https://tecnotv.club/4ksm/phpcode/lista5.php?c=a04k&token=tecnotv271126&f=.m3u8
 #EXTINF:-1 group-title="Nacional",Azteca
 https://azt-mun.otteravision.com/azt/mun/mun_720p_high.m3u8
 #EXTINF:-1 group-title="Noticias",RT
