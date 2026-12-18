@@ -4,7 +4,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=13917&device_os=html5&live
 #EXTINF:-1 group-title="Nacional",TVQ
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/source/index.m3u8
 #EXTINF:-1 group-title="Nacional",Canal 3
-https://guastream.com:3210/stream/play.m3u8
+https://ddycmnicl95kp.cloudfront.net/live/i8bocdjcqa5r/master.m3u8
 #EXTINF:-1 group-title="Nacional",Guatevisión
 http://redworld.pro:8880/live/Israel24/28ScypQbJ6pd/533384.m3u8
 #EXTINF:-1 group-title="Nacional",Canal Antigua
