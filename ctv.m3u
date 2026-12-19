@@ -184,7 +184,7 @@ http://38.190.100.202:8000/play/a01w/index.m3u8
 #EXTINF:-1 tvg-name="History" group-title="Documentales",History
 http://190.60.41.52:25000/play/a058/index.m3u8
 #EXTINF:-1 tvg-name="Historia" group-title="Documentales",Historia
-http://23.153.217.158:8080/34wazu564bemu89w/72maxe529weda74w/12344
+https://nousplayer.io:8443/live/brod3689/BryanYcamila10/1156022.m3u8
 #EXTINF:-1 tvg-name="H2" group-title="Documentales",H2
 http://38.190.100.202:8000/play/a05v/index.m3u8
 #EXTINF:-1 tvg-name="ID" group-title="Documentales",ID
