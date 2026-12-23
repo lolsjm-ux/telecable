@@ -10,7 +10,7 @@ http://190.60.41.52:25000/play/a04v/index.m3u8
 #EXTINF:-1 tvg-name="Canal Antigua" group-title="Nacional",Canal Antigua
 https://5ca9af4645e15.streamlock.net/antigua/videoantigua/chunklist_w662410708.m3u8
 #EXTINF:-1 tvg-name="FOX" group-title="Nacional",FOX
-http://190.61.101.11:7050/play/a0a4/index.m3u8?hlsmFlZ2lzIn0.e5m5faVnNpobcGlcYCLGPxITz8IX_7UhFuM5qNhKrMHLf_vNPAPpjkNVhwvemxQqoV1lB_TWxvZKPMmEEJLscQ&Expires=1795201572&Signature=KbFt7u9tCZS3Etk12Pv1Zm3AgORhankHX3B6+5wwssUSMY0jutpNnv3lruZ+UzoGiLMIGVqC6faV02tOX1AqbDLx5gNMaR4z2OC/8I3d/KT5iSqHgXZM+o0+nQWtsmkbwKm6S3dKOOAaa7oxrWK3Xm4P3nRfoVhqFk4lYLoWxBQn/duZ7ec97W1wOIp67fw58R9hGVSONZz9gstDeU1TE8/xWh1stMiaWqCBwuV3SbGyN11kcBG8NHCUp+oWm/nnnwYhCOW+RrrJ38zkrphUznq7wvgqlrR0s2IZZKQlob1vzaZAzDPl0ZJzoqsUxNY2Dw6vFXImmR4Owey8mpwR3A==&Key-Pair-Id=K4EI1QKCGKSTE
+http://m24u.top:8080/play/IHgyx91Am7xQteW1S1u6-7RtT4wOKXMJ7iMpWFDIMFc01572&Signature=KbFt7u9tCZS3Etk12Pv1Zm3AgORhankHX3B6+5wwssUSMY0jutpNnv3lruZ+UzoGiLMIGVqC6faV02tOX1AqbDLx5gNMaR4z2OC/8I3d/KT5iSqHgXZM+o0+nQWtsmkbwKm6S3dKOOAaa7oxrWK3Xm4P3nRfoVhqFk4lYLoWxBQn/duZ7ec97W1wOIp67fw58R9hGVSONZz9gstDeU1TE8/xWh1stMiaWqCBwuV3SbGyN11kcBG8NHCUp+oWm/nnnwYhCOW+RrrJ38zkrphUznq7wvgqlrR0s2IZZKQlob1vzaZAzDPl0ZJzoqsUxNY2Dw6vFXImmR4Owey8mpwR3A==&Key-Pair-Id=K4EI1QKCGKSTE
 #EXTINF:-1 tvg-name="Televisiete" group-title="Nacional",Televisiete
 https://ddycmnicl95kp.cloudfront.net/live/hm8maie2jnn2/master.m3u8
 #EXTINF:-1 tvg-name="Disney Jr" group-title="Infantil",Disney Jr
