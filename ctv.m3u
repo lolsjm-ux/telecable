@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-name="TVQ" group-title="Nacional",TVQ
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/source/index.m3u8
 #EXTINF:-1 tvg-id="I1004.16461.schedulesdirect.org" tvg-name="Las estrellas" group-title="Nacional",Las estrellas
-https://nousplayer.io:8443/live/brod3689/BryanYcamila10/4030.m3u8
+http://alfastr3am.lat:2082/Qwerty123/Qwerty123/683953.ts
 #EXTINF:-1 tvg-name="Canal 3" group-title="Nacional",Canal 3
 https://ddycmnicl95kp.cloudfront.net/live/i8bocdjcqa5r/master.m3u8
 #EXTINF:-1 tvg-name="Cartoonito" group-title="Infantil",Cartoonito
@@ -46,7 +46,7 @@ https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
 #EXTINF:-1 tvg-name="Univisión" group-title="General",Univisión
 https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast-audio_eng=128000-video=4000000.m3u8
 #EXTINF:-1 tvg-id="TelemundoWSCV.us" tvg-name="Telemundo este" group-title="General",Telemundo este
-https://nousplayer.io:8443/live/brod3689/BryanYcamila10/1156210.m3u8
+http://alfastr3am.lat:2082/Qwerty123/Qwerty123/679632.ts
 #EXTINF:-1 tvg-name="Imagen" group-title="Nacional",Imagen
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=13917&device_os=html5&livestream=1&custom_targeting=html5
 #EXTINF:-1 tvg-name="TVS" group-title="Nacional",TVS
@@ -236,6 +236,4 @@ http://200.115.96.61:9090/play/a0l2/index.m3u8
 #EXTINF:-1 tvg-name="Más tv" group-title="Nacional",Más tv
 https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8
 #EXTINF:-1 tvg-name="Nu9ve" group-title="General",Nu9ve
-https://nousplayer.io:8443/live/brod3689/BryanYcamila10/1155855.m3u8
-#EXTINF:-1 tvg-name="Canal 3 hd" group-title="Nacional",Canal 3 hd
-https://nousplayer.io:8443/live/brod3689/BryanYcamila10/42017.m3u8
+http://alfastr3am.lat:2082/Qwerty123/Qwerty123/562320.ts 
