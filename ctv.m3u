@@ -237,5 +237,5 @@ http://200.115.96.61:9090/play/a0l2/index.m3u8
 https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8
 #EXTINF:-1 tvg-name="Nu9ve" group-title="General",Nu9ve
 http://alfastr3am.lat:2082/Qwerty123/Qwerty123/562320.ts 
-#EXTINF:-1 tvg-id="TelemundoWSCV.us" tvg-name="Telemundo oeste" group-title="General",Telemundo este
-http://m24u.top:8080/play/IHgyx91Am7xQteW1S1u6-1tZ9ei6SDx9bt5vIkbwSN4
+#EXTINF:-1 tvg-id="TelemundoWSCV.us" tvg-name="Telemundo oeste" group-title="General",Telemundo oeste
+http://m24u.top:8080/play/IHgyx91Am7xQteW1S1u6-wwkhmmlTIeGuuqdjza6pn8
