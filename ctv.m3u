@@ -1,4 +1,4 @@
- #EXTM3U
+#EXTM3U
 #EXTINF:-1 tvg-name="TVQ" group-title="Nacional",TVQ
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/source/index.m3u8
 #EXTINF:-1 tvg-id="I1004.16461.schedulesdirect.org" tvg-name="Las estrellas" group-title="Nacional",Las estrellas
@@ -24,15 +24,15 @@ http://179.60.224.196:8000/play/a0dv/index.m3u8
 #EXTINF:-1 tvg-name="Guatevisión" group-title="Nacional",Guatevisión
 http://redworld.pro:8880/live/Israel24/28ScypQbJ6pd/533384.m3u8
 #EXTINF:-1 tvg-name="Canal 13" group-title="Nacional",Canal 13
-http://superxlatino.com:8880/live/jorgue2882733/5LjTSgGQz2N9/533385.m3u8
-#EXTINF:-1 tvg-name="Cartoon network" group-title="Infantil",Cartoon network
-http://190.60.41.52:25000/play/a006/index.m3u8
+http://181.119.177.253:8000/play/a033/index.m3u8
 #EXTINF:-1 tvg-name="Disney Channel" group-title="Infantil",Disney Channel
 http://38.156.13.106:8888/play/a04z/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon" group-title="Infantil",Nickelodeon
 http://38.190.100.202:8000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-name="tooncast" group-title="Infantil",tooncast
 http://190.60.41.52:25000/play/a05c/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon network" group-title="Infantil",Cartoon network
+http://190.60.41.52:25000/play/a006/index.m3u8
 #EXTINF:-1 tvg-name="Dreamworks" group-title="Infantil",Dreamworks
 http://190.60.41.52:25000/play/a011/index.m3u8
 #EXTINF:-1 tvg-name="Bitme" group-title="Infantil",Bitme
@@ -238,6 +238,14 @@ https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8
 #EXTINF:-1 tvg-name="Nu9ve" group-title="General",Nu9ve
 http://alfastr3am.lat:2082/Qwerty123/Qwerty123/562320.ts
 #EXTINF:-1 tvg-name="Telemundo Oeste" group-title="General",Telemundo Oeste
-https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
+http://167.250.223.26:9998/play/a04v/index.m3u8
 #EXTINF:-1 tvg-name="Canal tres" group-title="Nacional",Canal tres
 http://helapizzagt.com:8080/Sandrabonilla43/5FpNVtG/44337
+#EXTINF:-1 tvg-name="Antena 3 Internacional" group-title="General",Antena 3 Internacional
+http://181.224.255.210:8001/play/a0rc/index.m3u8?hls
+#EXTINF:-1 tvg-name="Televisiete 2" group-title="Nacional",Televisiete 2
+http://181.119.177.253:8000/play/a03n/index.m3u8
+#EXTINF:-1 tvg-name="a+" group-title="Nacional",a+
+http://179.60.224.196:8000/play/a0e2/index.m3u8
+#EXTINF:-1 tvg-name="Canal 11" group-title="Nacional",Canal 11
+http://181.119.177.253:8000/play/a034/index.m3u8
