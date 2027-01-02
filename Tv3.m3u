@@ -19,3 +19,45 @@ http://45.185.163.75:8000/play/a0c5/index.m3u8
 http://45.5.118.136:8888/play/a00p/index.m3u8
 #EXTINF:-1 group-title="Infantil",Cartoon Network
 http://8.243.70.51:8000/play/a03b/index.m3u8
+#EXTINF:-1 group-title="Nacional",Teleonce
+http://179.60.224.196:8000/play/a0dv/index.m3u8
+#EXTINF:-1 group-title="Infantil",Tooncast
+http://167.249.29.104:8000/play/a040/index.m3u8
+#EXTINF:-1 group-title="Nacional",Canal 13
+http://181.119.177.253:8000/play/a033/index.m3u8
+#EXTINF:-1 group-title="Infantil",Memorias toons
+http://181.225.96.102:8000/play/a026/index.m3u8
+#EXTINF:-1 group-title="General",Las estrellas
+http://45.5.118.136:8888/play/a019/index.m3u8
+#EXTINF:-1 group-title="Nacional",Guatevisión
+http://168.228.44.241:9997/play/a09g/index.m3u8
+#EXTINF:-1 group-title="Nacional",Canal Antigua
+https://5ca9af4645e15.streamlock.net/antigua/videoantigua/chunklist_w662410708.m3u8
+#EXTINF:-1 group-title="General",Nueve
+http://186.33.1.71:8000/play/a040/index.m3u8
+#EXTINF:-1 group-title="Nacional",Nuevo mundo
+http://190.97.187.228:8000/play/a09n
+#EXTINF:-1 group-title="Nacional",A+
+http://200.115.120.1:8000/play/ca060/index.m3u8
+#EXTINF:-1 group-title="Nacional",Azteca guate
+http://helapizzagt.com:8080/Sandrabonilla43/5FpNVtG/42157
+#EXTINF:-1 group-title="General",Galavision
+http://177.10.184.60:8002/play/a01t/index.m3u8
+#EXTINF:-1 group-title="Nacional",Tn23
+https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
+#EXTINF:-1 group-title="Nacional",Gobierno
+http://177.53.153.21:8000/play/a12y/index.m3u8
+#EXTINF:-1 group-title="Nacional",La red
+http://186.3.191.218:8000/play/a0xb
+#EXTINF:-1 group-title="Nacional",Guatemala como (pendiente)
+http://45.171.64.30:8800/play/a07l
+#EXTINF:-1 group-title="General",Telefe
+http://38.56.111.14:8000/play/a037/index.m3u8
+#EXTINF:-1 group-title="Nacional",Tvgt
+https://stream.tvgtmedios.com/tvgt/index.m3u8
+#EXTINF:-1 group-title="General",Telemundo
+http://168.228.44.241:9997/play/a07c/index.m3u8
+#EXTINF:-1 group-title="General",Univision
+https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast-audio_eng=128000-video=4000000.m3u8
+#EXTINF:-1 group-title="Novelas",Unicable
+http://190.83.9.222:8000/play/ca072/index.m3u8
